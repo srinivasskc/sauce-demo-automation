@@ -1,12 +1,12 @@
-import {Page, Locator} from '@playwright/test'
+import {Page} from '@playwright/test'
 
 export class LoginPage{
     readonly page: Page
     readonly baseURL: string | undefined
 
     constructor(page: Page){
-        this.page = page,
-        this.baseURL = process.env.BASE_URL        
+        this.page = page
+        this.baseURL = process.env.BASE_URL
     }
 
     async goto(){
