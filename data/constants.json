@@ -1,0 +1,10 @@
+{
+    "url":{
+        "base": "https://www.saucedemo.com",
+        "login": "/",
+        "inventory": "/inventory.html"
+    },
+    "texts": {
+        "products": "Products"
+    }
+}
