@@ -4,6 +4,8 @@ import dotenv from 'dotenv';
 import path from 'path';
 dotenv.config({ path: path.resolve(import.meta.dirname, '.env') });
 
+
+
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
@@ -32,17 +34,17 @@ export default defineConfig({
   projects: [
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'] },
+      use: { ...devices['Desktop Chrome'] , testIdAttribute: 'data-test'},
     },
 
     {
       name: 'firefox',
-      use: { ...devices['Desktop Firefox'] },
+      use: { ...devices['Desktop Firefox'] ,testIdAttribute: 'data-test' },
     },
 
     {
       name: 'webkit',
-      use: { ...devices['Desktop Safari'] },
+      use: { ...devices['Desktop Safari'] , testIdAttribute: 'data-test' },
     },
 
     /* Test against mobile viewports. */
