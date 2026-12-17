@@ -6,6 +6,9 @@
     },
     "texts": {
         "products": "Products",
-        "error_message": "Epic sadface: Username and password do not match any user in this service"
+        "error_message": "Epic sadface: Username and password do not match any user in this service",
+        "cart_page": "Your Cart",
+        "product_Sauce Labs Bike Light": "Sauce Labs Bike Light",
+        "product_Sauce Labs Onesie": "Sauce Labs Onesie"
     }
 }

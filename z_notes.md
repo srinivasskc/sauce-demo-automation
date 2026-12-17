@@ -53,3 +53,12 @@
 ## 
 - baseURL: process.env.BASE_URL
 - So, in spec.ts file: await page.goto("/")
+
+
+## Recommended Planning order
+
+- Tests (scenarios): First identify what you need to test.
+- Pages (Page Objects): Create reusable classes containing locators and actions.
+- Fixtures: Set up reusable test dependencies, such as authenticated users.
+- Implement tests: Write the actual Playwright test code using Pages and Fixtures.
+- Execute and debug: Run tests and fix failures.
