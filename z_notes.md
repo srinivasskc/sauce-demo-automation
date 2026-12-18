@@ -62,3 +62,7 @@
 - Fixtures: Set up reusable test dependencies, such as authenticated users.
 - Implement tests: Write the actual Playwright test code using Pages and Fixtures.
 - Execute and debug: Run tests and fix failures.
+
+
+## Future:
+- Need to see, if there is a way to use AI for Page Object Locators

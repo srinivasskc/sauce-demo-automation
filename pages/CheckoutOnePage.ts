@@ -2,6 +2,7 @@ import { Page, Locator } from '@playwright/test'
 
 export class CheckoutOnePage {
     private readonly page: Page
+    readonly checkoutTitle : Locator
     readonly firstNameInput: Locator
     readonly lastNameInput: Locator
     readonly zipCodeInput: Locator
@@ -9,6 +10,7 @@ export class CheckoutOnePage {
 
     constructor(page: Page) {
         this.page = page
+        this.checkoutTitle = this.page.getByTestId("title")
         this.firstNameInput = this.page.getByRole("textbox", { name: "First Name" })
         this.lastNameInput = this.page.getByRole("textbox", { name: "Last Name" })
         this.zipCodeInput = this.page.getByRole("textbox", { name: "Zip/Postal Code" })

@@ -29,6 +29,9 @@ export class InventoryPage {
     // Both the image and the title are "View details for <name>" buttons, so pick the title one.
     async openProduct(name: string): Promise<void> {
         await this.page.getByRole("button", { name: `View details for ${name}` }).last().click()
+        // Wait until the detail page has rendered (the URL changes before the content does),
+        // otherwise the next step may still see the inventory page.
+        await this.page.getByRole("button", { name: "Back to products" }).waitFor()
     }
 
     async addToCart(name: string): Promise<void> {
@@ -60,7 +63,7 @@ export class InventoryPage {
         // need to learn this.
     }
 
-    async openCart(): Promise<void> {
+    async clickCartIconButton(): Promise<void> {
         await this.cartIconButton.click()
     }
 }

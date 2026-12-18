@@ -67,7 +67,7 @@ test("Add multiple products updates the cart count", async () => {
 
 test("Open cart from inventory page", async ({ page }) => {
     await inventoryPage.addToCart(`${constants.texts['product_Sauce Labs Bike Light']}`)
-    await inventoryPage.openCart()
+    await inventoryPage.clickCartIconButton()
 
     await expect(page).toHaveURL(/cart\.html/)
 })

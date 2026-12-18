@@ -9,6 +9,9 @@
         "error_message": "Epic sadface: Username and password do not match any user in this service",
         "cart_page": "Your Cart",
         "product_Sauce Labs Bike Light": "Sauce Labs Bike Light",
-        "product_Sauce Labs Onesie": "Sauce Labs Onesie"
+        "product_Sauce Labs Onesie": "Sauce Labs Onesie",
+        "product_Sauce Labs Bike Light_price": "$9.99",
+        "product_Sauce Labs Onesie_price": "$7.99",
+        "checkout_page_one_title": "Checkout: Your Information"
     }
 }
