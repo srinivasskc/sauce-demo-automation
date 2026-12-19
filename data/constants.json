@@ -12,6 +12,24 @@
         "product_Sauce Labs Onesie": "Sauce Labs Onesie",
         "product_Sauce Labs Bike Light_price": "$9.99",
         "product_Sauce Labs Onesie_price": "$7.99",
-        "checkout_page_one_title": "Checkout: Your Information"
+
+        "checkout_page_one_title": "Checkout: Your Information",
+        "checkout_error_lastname": "Error: Last Name is required",
+        "checkout_error_postalcode": "Error: Postal Code is required",
+        "checkout_error_firstname": "Error: First Name is required",
+
+        "checkout_page_two_title": "Checkout: Overview",
+        "checkout_page_two_payment_info": "SauceCard #31337",
+        "checkout_page_two_shipping_info": "Free Pony Express Delivery!",
+        "checkout_page_two_item_sub_total_value": "Item total: $7.99",
+        "checkout_page_two_tax_value": "Tax: $0.64",
+        "checkout_page_total_value": "Total: $8.63",
+
+        "checkout_page_complete_title": "Checkout: Complete!",
+        "checkout_complete_page_header": "Thank you for your order!",
+        "checkout_complete_page_text" : "Your order has been dispatched, and will arrive just as fast as the pony can get there!"
+        
+        
+        
     }
 }

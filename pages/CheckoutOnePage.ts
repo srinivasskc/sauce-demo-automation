@@ -7,6 +7,9 @@ export class CheckoutOnePage {
     readonly lastNameInput: Locator
     readonly zipCodeInput: Locator
     readonly continueButton: Locator
+    readonly cancelButton : Locator
+    readonly errorMessage: Locator
+    readonly errorMsgCloseButton : Locator
 
     constructor(page: Page) {
         this.page = page
@@ -15,23 +18,45 @@ export class CheckoutOnePage {
         this.lastNameInput = this.page.getByRole("textbox", { name: "Last Name" })
         this.zipCodeInput = this.page.getByRole("textbox", { name: "Zip/Postal Code" })
         this.continueButton = this.page.getByRole("button", { name: "Continue" })
+        this.cancelButton = this.page.getByRole("button",{name: "Cancel"})
+        this.errorMessage = this.page.getByTestId("error")
+        this.errorMsgCloseButton = this.page.getByTestId("error-button")
     }
 
     // User input from tests.
-    async fillCheckoutInfo(firstName: string, lastName: string, zipCode: string): Promise<void> {
+    async fillCheckoutTextBoxInfo(firstName: string, lastName: string, zipCode: string): Promise<void> {
         await this.firstNameInput.fill(firstName)
         await this.lastNameInput.fill(lastName)
         await this.zipCodeInput.fill(zipCode)
     }
 
-    async clickContinue(): Promise<void> {
+    async fillOnlyFirstName(firstName: string): Promise<void> {
+        await this.firstNameInput.fill(firstName)
+    }
+
+    async fillOnlyLastName(lastName: string): Promise<void> {
+        await this.lastNameInput.fill(lastName)
+    }
+
+    async fillOnlyZipCode(zipCode: string): Promise<void> {
+        await this.zipCodeInput.fill(zipCode)
+    }
+
+    async fillOnlyFirstNameLastName(firstName: string,lastName: string): Promise<void> {
+        await this.firstNameInput.fill(firstName),
+        await this.lastNameInput.fill(lastName)
+    }
+
+    async clickContinueButton(): Promise<void> {
         await this.continueButton.click()
     }
 
-    /*
-    async checkoutPageOne(firstName: string, lastName: string, zipCode: string): Promise<void> {
-        await this.fillCheckoutInfo(firstName, lastName, zipCode)
-        await this.clickContinue()
+    async clickCancelButton(): Promise<void> {
+        await this.cancelButton.click()
     }
-    */
+
+    async clickErrorMessageCloseIcon(): Promise<void> {
+        await this.errorMsgCloseButton.click()
+    }
+
 }
