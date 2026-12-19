@@ -16,6 +16,9 @@ node_modules/
 # Claude Code local settings
 .claude/settings.local.json
 
+# Package manager
+.pnpm-store/
+
 # Logs
 *.log
 npm-debug.log*
